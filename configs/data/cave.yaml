@@ -1,0 +1,12 @@
+# Dataset: cave
+dataset:
+  name: cave
+  root: data/processed/cave
+  shape_hint: [32, 512, 512, 31]
+  wavelength_nm: [400, 700]
+  role: "Train 20 / test 12"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/cave.npy
+  splits: splits/cave.json

@@ -1,0 +1,7 @@
+# Degradation U-set U2_defocus
+degradation:
+  psf: disk
+  radius: 3.0
+  scale: 4
+  noise_std: 0.01
+  separable: false

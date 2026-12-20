@@ -1,0 +1,14 @@
+# Downstream classifier on fused Pavia University
+downstream:
+  task: scene_classification
+  dataset: paviaU
+  n_classes: 9
+  backbone: cnn_small
+  patch: 11x11
+  batch_size: 128
+  learning_rate: 1.0e-3
+  epochs: 150
+  train_pixels: 1800
+  calibration_pixels: 200
+  test_pixels: 40776
+  seed: 0

@@ -1,0 +1,12 @@
+# Dataset: arad1k
+dataset:
+  name: arad1k
+  root: data/processed/arad1k
+  shape_hint: [950, 482, 512, 31]
+  wavelength_nm: [400, 700]
+  role: "Train 900 / test 50"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/arad1k.npy
+  splits: splits/arad1k.json

@@ -1,0 +1,41 @@
+# CNP-Fusion backbone (Table III of the manuscript)
+model:
+  name: cnp_fusion
+  base_channels: 64
+  depths: [6, 6, 6]
+  heads: 4
+  window_size: 8
+  mlp_ratio: 2
+  internal_dwt_levels: 2
+  null_space_levels: 3
+  time_embedding_dim: 128
+  time_mlp_hidden: 512
+  cond_channels_auto: true
+
+train:
+  framework: pytorch
+  hardware: 1xA100_40GB
+  patch_size: 128
+  batch_size: 8
+  optimizer: adamw
+  beta1: 0.9
+  beta2: 0.99
+  weight_decay: 0.0
+  learning_rate: 2.0e-4
+  warmup_iters: 5000
+  total_iters: 300000
+  ema_decay: 0.9999
+  loss:
+    flow_matching: 1.0
+    aux_beta: 0.1
+  seeds: [0, 1, 2]
+
+sample:
+  teacher_steps: 50
+  student_steps: 4
+  K: 16
+  data_step_cg_iters: 20
+
+calibration:
+  alphas: [0.10, 0.05]
+  unit: 128x128

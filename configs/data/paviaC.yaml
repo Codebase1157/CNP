@@ -1,0 +1,12 @@
+# Dataset: paviaC
+dataset:
+  name: paviaC
+  root: data/processed/paviaC
+  shape_hint: [1096, 715, 102]
+  wavelength_nm: [430, 860]
+  role: "Train 70% / test 30%"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/paviaC.npy
+  splits: splits/paviaC.json

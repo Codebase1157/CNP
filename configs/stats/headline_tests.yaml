@@ -1,0 +1,82 @@
+# The 11 Holm-corrected Wilcoxon tests reported in Table V-A.
+tests:
+  - name: "ARAD-1K R=8 vs CAUWT"
+    dataset: arad1k
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 50
+    raw_p: 2.4e-5
+  - name: "CAVE R=4 vs CAUWT"
+    dataset: cave
+    scale: 4
+    metric: PSNR
+    baseline: cauwt
+    n: 12
+    raw_p: 1.3e-3
+  - name: "Pavia Centre R=8 vs CAUWT"
+    dataset: paviaC
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 20
+    raw_p: 2.9e-3
+  - name: "CAVE R=8 vs 3DT-Net"
+    dataset: cave
+    scale: 8
+    metric: PSNR
+    baseline: 3dt_net
+    n: 12
+    raw_p: 3.1e-3
+  - name: "Washington DC Mall R=8 vs CAUWT"
+    dataset: wdc
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 18
+    raw_p: 3.4e-3
+  - name: "KAIST R=4 vs CAUWT"
+    dataset: kaist
+    scale: 4
+    metric: PSNR
+    baseline: cauwt
+    n: 10
+    raw_p: 3.9e-3
+  - name: "Harvard R=8 vs CAUWT (unseen)"
+    dataset: harvard
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 50
+    raw_p: 4.7e-3
+  - name: "Houston 2018 QNR vs CAUWT"
+    dataset: houston2018
+    scale: 1
+    metric: QNR
+    baseline: cauwt
+    n: 32
+    raw_p: 4.8e-3
+  - name: "Chikusei R=8 vs CAUWT"
+    dataset: chikusei
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 22
+    raw_p: 5.1e-3
+  - name: "KAIST R=8 vs CAUWT"
+    dataset: kaist
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 10
+    raw_p: 5.9e-3
+  - name: "Pavia University R=8 vs CAUWT"
+    dataset: paviaU
+    scale: 8
+    metric: PSNR
+    baseline: cauwt
+    n: 24
+    raw_p: 6.3e-3
+
+correction: holm
+alpha: 0.05

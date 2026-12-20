@@ -1,0 +1,12 @@
+# Dataset: enmap_potsdam
+dataset:
+  name: enmap_potsdam
+  root: data/processed/enmap_potsdam
+  shape_hint: [1024, 1024, 224]
+  wavelength_nm: [420, 2450]
+  role: "Real EnMAP + Sentinel-2"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/enmap_potsdam.npy
+  splits: splits/enmap_potsdam.json

@@ -1,0 +1,7 @@
+# Degradation U-set standard
+degradation:
+  psf: gaussian
+  sigma: 1.5
+  scale: 4
+  noise_std: 0.01
+  separable: true

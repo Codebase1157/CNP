@@ -1,0 +1,12 @@
+# Dataset: chikusei
+dataset:
+  name: chikusei
+  root: data/processed/chikusei
+  shape_hint: [2517, 2335, 128]
+  wavelength_nm: [363, 1018]
+  role: "Train 70% / test 30%"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/chikusei.npy
+  splits: splits/chikusei.json

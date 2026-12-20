@@ -1,0 +1,9 @@
+# Degradation U-set U1_aniso_psf
+degradation:
+  psf: anisotropic
+  sigma_x: 2.3
+  sigma_y: 0.8
+  theta: 0.5236
+  scale: 4
+  noise_std: 0.01
+  separable: false

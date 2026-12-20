@@ -1,0 +1,12 @@
+# Dataset: houston2018
+dataset:
+  name: houston2018
+  root: data/processed/houston2018
+  shape_hint: [1202, 4172, 48]
+  wavelength_nm: [380, 1050]
+  role: "Real; class labels"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/houston2018.npy
+  splits: splits/houston2018.json

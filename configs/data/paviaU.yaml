@@ -1,0 +1,12 @@
+# Dataset: paviaU
+dataset:
+  name: paviaU
+  root: data/processed/paviaU
+  shape_hint: [610, 340, 103]
+  wavelength_nm: [430, 860]
+  role: "Test only; class labels"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/paviaU.npy
+  splits: splits/paviaU.json

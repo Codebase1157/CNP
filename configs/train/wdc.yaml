@@ -1,0 +1,12 @@
+# Training config: wdc
+train:
+  dataset: wdc
+  model_config: configs/model/cnp_fusion.yaml
+  degradation: configs/degradations/training.yaml
+  batch_size: 8
+  patch_size: 128
+  total_iters: 300000
+  warmup_iters: 5000
+  learning_rate: 2.0e-4
+  seeds: [0, 1, 2]
+  save_dir: checkpoints/wdc/

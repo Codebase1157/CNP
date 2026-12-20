@@ -1,0 +1,12 @@
+# Dataset: icvl
+dataset:
+  name: icvl
+  root: data/processed/icvl
+  shape_hint: [201, 1392, 1300, 31]
+  wavelength_nm: [400, 700]
+  role: "Train and calibrate"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/icvl.npy
+  splits: splits/icvl.json

@@ -1,0 +1,8 @@
+# Degradation U-set U6_cross_dataset
+degradation:
+  psf: gaussian
+  sigma: 1.5
+  scale: 4
+  noise_std: 0.015
+  cross: true
+  separable: true

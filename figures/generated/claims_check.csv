@@ -1,0 +1,30 @@
+id,text,expected,actual,PASS
+C01,"CNP-Fusion PSNR on CAVE at R=4, K=16",50.74,50.74,True
+C02,"CNP-Fusion PSNR on CAVE at R=8, K=16",48.95,48.95,True
+C03,CNP-Fusion PSNR on KAIST at R=4,47.81,47.81,True
+C04,CNP-Fusion PSNR on KAIST at R=8,46.15,46.15,True
+C05,CNP-Fusion PSNR on Harvard,44.32,44.32,True
+C06,CNP-Fusion PSNR on ARAD-1K,46.88,46.88,True
+C07,CNP-Fusion PSNR on Chikusei,40.48,40.48,True
+C08,CNP-Fusion PSNR on Pavia Centre,36.08,36.08,True
+C09,CNP-Fusion PSNR on Pavia University,34.76,34.76,True
+C10,CNP-Fusion PSNR on Washington DC Mall,36.89,36.89,True
+C11,CNP-Fusion PSNR on U1 anisotropic PSF,48.02,48.02,True
+C12,CNP-Fusion PSNR on U2 defocus,47.65,47.65,True
+C13,CNP-Fusion mean drop across U1-U6,-1.39,-1.39,True
+C14,CNP-Fusion coverage at 90% (conformal),0.902,0.902,True
+C15,CNP-Fusion coverage at 95% (conformal),0.952,0.952,True
+C16,"CNP-Fusion coverage, weighted CP, U1-U5",0.892,0.892,True
+C17,"CNP-Fusion Spearman rho, uncertainty vs error",0.68,0.68,True
+C18,CNP-Fusion AUSE,0.036,0.036,True
+C19,CNP-Fusion QNR on Houston 2018,0.9101,0.9101,True
+C20,CNP-Fusion QNR on Potsdam EnMAP+S2,0.933,0.933,True
+C21,"CNP-Fusion PSNR Pavia U, c=90% selective",82.4,82.4,True
+C22,"CNP-Fusion PSNR Pavia U, c=70% selective",94.3,94.3,True
+C23,Wilcoxon raw p on ARAD-1K (CAUWT),2.4e-05,2.4e-05,True
+C24,Wilcoxon raw p on CAVE (CAUWT),0.0013,0.0013,True
+C25,Ablation: pixel-domain generator PSNR,48.45,48.45,True
+C26,Ablation: steps T=8 PSNR,48.91,48.91,True
+C27,Ablation: K=32 samples PSNR,48.96,48.96,True
+C28,"Full model PSNR (T=4, K=16)",48.95,48.95,True
+C29,CNP-Fusion residual to Y (data fidelity),1.8e-14,1.8e-14,True

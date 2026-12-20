@@ -1,0 +1,7 @@
+# Degradation U-set U5_noise
+degradation:
+  psf: gaussian
+  sigma: 1.5
+  scale: 4
+  noise_std: 0.03
+  separable: true

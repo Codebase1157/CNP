@@ -1,0 +1,12 @@
+# Dataset: harvard
+dataset:
+  name: harvard
+  root: data/processed/harvard
+  shape_hint: [50, 1392, 1040, 31]
+  wavelength_nm: [420, 720]
+  role: "Test only (KAIST model)"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/harvard.npy
+  splits: splits/harvard.json

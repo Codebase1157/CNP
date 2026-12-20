@@ -1,0 +1,11 @@
+# Calibration config: weighted_shift
+calibration:
+  alpha: 0.1
+  mode: weighted_cp
+  test_sets:
+  - U1_aniso_psf
+  - U2_defocus
+  - U3_new_srf
+  - U4_misregistration
+  - U5_noise
+  - U6_cross_dataset

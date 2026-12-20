@@ -1,0 +1,12 @@
+# Dataset: kaist
+dataset:
+  name: kaist
+  root: data/processed/kaist
+  shape_hint: [30, 3376, 2704, 31]
+  wavelength_nm: [420, 720]
+  role: "Train 20 / test 10"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/kaist.npy
+  splits: splits/kaist.json

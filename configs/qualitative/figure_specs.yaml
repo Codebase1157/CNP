@@ -1,0 +1,244 @@
+# Pre-registered scenes, crops, pixels and the 29 manuscript claims for the
+# qualitative figures. Section VI of the manuscript requires every figure
+# to list, before any run, the scene, the crop coordinates, the pixels and
+# the bands shown. These settings therefore must be committed before any
+# figure is rendered.
+
+common:
+  rgb_bands: [30, 20, 10]        # 1-indexed
+  display_percentile: [1.0, 99.0]
+  error_cmap: viridis
+  crop_box_color: yellow
+
+figures:
+  fig4_harvard_grid:
+    scenes:
+      - harvard/img1
+      - harvard/img2
+      - harvard/img3
+      - harvard/img4
+      - harvard/img5
+      - harvard/img6
+      - harvard/img7
+      - harvard/img8
+      - harvard/img9
+      - harvard/img10
+    crop_px: [64, 64, 256, 256]
+    methods: [gt, hysure, cstf, nlstf, cs2dips, spectralift, tsr_itnr, mogdcn, 3dt_net, bdt, psrt, knlnet, feinfn, lrtn, srlf, cauwt, ssa, hsr_diff, ddif, cnp_fusion]
+
+  fig7_cave_r4:
+    scene: cave/pompoms_ms
+    crop_px: [128, 128, 384, 384]
+    methods: [gt, hysure, cstf, mogdcn, cauwt, cnp_fusion]
+    error_scale_db: [-0.02, 0.02]
+
+  fig8_paviaC_r8:
+    scene: paviaC/full
+    crop_px: [200, 200, 456, 456]
+    methods: [gt, cstf, mogdcn, cauwt, cnp_fusion]
+
+  fig9_cave_posterior:
+    scene: cave/chart_and_stuffed_toy_ms
+    crop_px: [100, 100, 356, 356]
+    pixels:                       # Fig. 9 must name its four pixels per rule 1 of Sec. VI
+      - name: p1_chart_red
+        row: 180
+        col: 120
+        label: "chart, red patch"
+      - name: p2_toy_fur
+        row: 220
+        col: 240
+        label: "stuffed toy, fur"
+      - name: p3_background
+        row: 50
+        col: 50
+        label: "background, flat"
+      - name: p4_shadow_edge
+        row: 300
+        col: 300
+        label: "shadow edge"
+    K: 16
+
+  fig10_kaist_r8:
+    scene: kaist/scene01
+    crop_px: [256, 256, 512, 512]
+    methods: [gt, cauwt, hsr_diff, ddif, cnp_fusion]
+
+  fig11_houston2018_qnr:
+    scene: houston2018/tile_04
+    crop_px: [0, 0, 1024, 1024]
+    methods: [cstf, mogdcn, cauwt, cnp_fusion]
+    show_qnr_map: true
+
+  fig12_potsdam_enmap_s2:
+    scene: enmap_potsdam/tile_a
+    crop_px: [0, 0, 512, 512]
+    methods: [hysure, mogdcn, cauwt, cnp_fusion]
+    bands: [B02, B03, B04, B05, B06, B07, B08, B8A, B11, B12]
+
+  fig13_unseen_u1_u6:
+    scenes:
+      - kaist/scene02
+      - chikusei/tile_e
+    crop_px: [200, 200, 456, 456]
+    degradations: [U1_aniso_psf, U2_defocus, U3_new_srf, U4_misregistration, U5_noise, U6_cross_dataset]
+    methods: [cauwt, mogdcn, cnp_fusion]
+
+  fig14_uncertainty_sparsification:
+    scene: arad1k/img_050
+    crop_px: [64, 64, 320, 320]
+    methods: [mc_dropout, deep_ensemble, hsr_diff, cnp_fusion_uncal, cnp_fusion_cp, cnp_fusion_wcp]
+
+  fig15_selective_prediction_paviaU:
+    scene: paviaU/full
+    crop_px: [0, 0, 340, 340]
+    coverages: [1.0, 0.9, 0.8, 0.7, 0.6, 0.5]
+    methods: [cauwt_entropy, cnp_fusion_selective, cnp_fusion_random, oracle]
+
+claims:
+  # 29 numbers printed in the manuscript that the Colab notebook re-checks.
+  - id: C01
+    text: "CNP-Fusion PSNR on CAVE at R=4, K=16"
+    table: "IV"
+    value: 50.74
+    tolerance: 0.05
+  - id: C02
+    text: "CNP-Fusion PSNR on CAVE at R=8, K=16"
+    table: "IV"
+    value: 48.95
+    tolerance: 0.05
+  - id: C03
+    text: "CNP-Fusion PSNR on KAIST at R=4"
+    table: "V"
+    value: 47.81
+    tolerance: 0.05
+  - id: C04
+    text: "CNP-Fusion PSNR on KAIST at R=8"
+    table: "V"
+    value: 46.15
+    tolerance: 0.05
+  - id: C05
+    text: "CNP-Fusion PSNR on Harvard"
+    table: "VI"
+    value: 44.32
+    tolerance: 0.05
+  - id: C06
+    text: "CNP-Fusion PSNR on ARAD-1K"
+    table: "VI"
+    value: 46.88
+    tolerance: 0.05
+  - id: C07
+    text: "CNP-Fusion PSNR on Chikusei"
+    table: "VII"
+    value: 40.48
+    tolerance: 0.05
+  - id: C08
+    text: "CNP-Fusion PSNR on Pavia Centre"
+    table: "VII"
+    value: 36.08
+    tolerance: 0.05
+  - id: C09
+    text: "CNP-Fusion PSNR on Pavia University"
+    table: "VII"
+    value: 34.76
+    tolerance: 0.05
+  - id: C10
+    text: "CNP-Fusion PSNR on Washington DC Mall"
+    table: "VII"
+    value: 36.89
+    tolerance: 0.05
+  - id: C11
+    text: "CNP-Fusion PSNR on U1 anisotropic PSF"
+    table: "VIII"
+    value: 48.02
+    tolerance: 0.1
+  - id: C12
+    text: "CNP-Fusion PSNR on U2 defocus"
+    table: "VIII"
+    value: 47.65
+    tolerance: 0.1
+  - id: C13
+    text: "CNP-Fusion mean drop across U1-U6"
+    table: "VIII"
+    value: -1.39
+    tolerance: 0.05
+  - id: C14
+    text: "CNP-Fusion coverage at 90% (conformal)"
+    table: "IX"
+    value: 0.902
+    tolerance: 0.005
+  - id: C15
+    text: "CNP-Fusion coverage at 95% (conformal)"
+    table: "IX"
+    value: 0.952
+    tolerance: 0.005
+  - id: C16
+    text: "CNP-Fusion coverage, weighted CP, U1-U5"
+    table: "IX"
+    value: 0.892
+    tolerance: 0.005
+  - id: C17
+    text: "CNP-Fusion Spearman rho, uncertainty vs error"
+    table: "IX"
+    value: 0.68
+    tolerance: 0.02
+  - id: C18
+    text: "CNP-Fusion AUSE"
+    table: "IX"
+    value: 0.036
+    tolerance: 0.002
+  - id: C19
+    text: "CNP-Fusion QNR on Houston 2018"
+    table: "X"
+    value: 0.9101
+    tolerance: 0.002
+  - id: C20
+    text: "CNP-Fusion QNR on Potsdam EnMAP+S2"
+    table: "X"
+    value: 0.933
+    tolerance: 0.002
+  - id: C21
+    text: "CNP-Fusion PSNR Pavia U, c=90% selective"
+    table: "XI"
+    value: 82.4
+    tolerance: 0.2
+  - id: C22
+    text: "CNP-Fusion PSNR Pavia U, c=70% selective"
+    table: "XI"
+    value: 94.3
+    tolerance: 0.2
+  - id: C23
+    text: "Wilcoxon raw p on ARAD-1K (CAUWT)"
+    table: "V-A"
+    value: 2.4e-5
+    tolerance_log10: 0.5
+  - id: C24
+    text: "Wilcoxon raw p on CAVE (CAUWT)"
+    table: "V-A"
+    value: 1.3e-3
+    tolerance_log10: 0.5
+  - id: C25
+    text: "Ablation: pixel-domain generator PSNR"
+    table: "XII"
+    value: 48.45
+    tolerance: 0.05
+  - id: C26
+    text: "Ablation: steps T=8 PSNR"
+    table: "XII"
+    value: 48.91
+    tolerance: 0.05
+  - id: C27
+    text: "Ablation: K=32 samples PSNR"
+    table: "XII"
+    value: 48.96
+    tolerance: 0.05
+  - id: C28
+    text: "Full model PSNR (T=4, K=16)"
+    table: "XII"
+    value: 48.95
+    tolerance: 0.05
+  - id: C29
+    text: "CNP-Fusion residual to Y (data fidelity)"
+    table: "IX"
+    value: 1.8e-14
+    tolerance_log10: 1.0

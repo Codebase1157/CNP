@@ -1,0 +1,6 @@
+# Calibration config: enmap_potsdam
+calibration:
+  alpha: 0.1
+  mode: split_cp
+  test_sets:
+  - enmap_potsdam

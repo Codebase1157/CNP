@@ -1,0 +1,12 @@
+# Dataset: wdc
+dataset:
+  name: wdc
+  root: data/processed/wdc
+  shape_hint: [1208, 307, 191]
+  wavelength_nm: [400, 2400]
+  role: "Train 70% / test 30%"
+  reflectance_range: [0.0, 1.0]
+  dtype: float32
+  layout: HWC
+  srf: data/srf/wdc.npy
+  splits: splits/wdc.json

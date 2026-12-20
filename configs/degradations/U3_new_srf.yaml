@@ -1,0 +1,8 @@
+# Degradation U-set U3_new_srf
+degradation:
+  psf: gaussian
+  sigma: 1.7
+  scale: 4
+  noise_std: 0.01
+  srf: data/srf/unseen_srf.npy
+  separable: true
