@@ -1,0 +1,2 @@
+# SHA-256 of each provider archive placed under data/raw/
+# <sha256>  <archive_name>

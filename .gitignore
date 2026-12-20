@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# PyTorch / jax
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and local runs
+results/logs/*.log
+results/logs/*.json
+!results/logs/.gitkeep
+*.tmp
+tmp/
+scratch/
+
+# Data folders stay empty until the user fills them
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated figures stay out of git (LFS covers the big ones)
+figures/generated/*
+!figures/generated/.gitkeep
+
+# Coverage / test outputs
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Documentation builds
+docs/_build/
+site/

@@ -1,0 +1,2 @@
+# SHA-256 of each .npy produced by scripts/data/prepare_all.py
+# <sha256>  <dataset>/<scene>.npy

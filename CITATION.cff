@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CNP-Fusion: Calibrated Null-space Projection with Flow Matching for Hyperspectral-Multispectral Image Fusion"
+authors:
+  - family-names: "Anonymous"
+    given-names: "Author"
+version: 0.1.0
+date-released: "2026-11-01"
+license: MIT
+repository-code: "https://github.com/anonymous/CNP-Fusion"
+# doi: 10.5281/zenodo.XXXXXXX   # TODO: fill on v1.0 tag
+preferred-citation:
+  type: article
+  title: "CNP-Fusion: Calibrated Null-space Projection with Flow Matching for Hyperspectral-Multispectral Image Fusion"
+  authors:
+    - family-names: "Anonymous"
+      given-names: "Author"
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  year: 2026
