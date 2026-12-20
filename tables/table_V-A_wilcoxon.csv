@@ -1,0 +1,12 @@
+Test,n,raw_p,holm_adj_p
+ARAD-1K (R=8; CAUWT),50,2.4e-05,0.00026
+CAVE (R=4; CAUWT),12,0.0013,0.013
+Pavia Centre (R=8; CAUWT),20,0.0029,0.026
+CAVE (R=8; 3DT-Net on PSNR),12,0.0031,0.026
+Washington DC Mall (R=8; CAUWT),18,0.0034,0.026
+KAIST (R=4; CAUWT),10,0.0039,0.026
+"Harvard (R=8; CAUWT, unseen)",50,0.0047,0.026
+Houston 2018 (QNR; CAUWT),32,0.0048,0.026
+Chikusei (R=8; CAUWT),22,0.0051,0.026
+KAIST (R=8; CAUWT),10,0.0059,0.026
+Pavia University (R=8; CAUWT),24,0.0063,0.026
