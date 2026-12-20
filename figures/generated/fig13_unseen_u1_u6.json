@@ -1,0 +1,9 @@
+{
+  "png_sha256": "a4beff9d0a40707c9ba9511c46014ef87b61e718f0cd1361e06c50e0f0f1e25c",
+  "pdf_sha256": "eb1c678a9cb2ea9e9224757a58b5a23d777b98f08d88d85d23201687fc5abe9d",
+  "inputs": [
+    "results/tables/table_VIII_unseen.csv"
+  ],
+  "spec_sha256": "8273469ab3be000411c6019e6a64f17f8f58ca3f9fb015e13bf8d1cd9277bf53",
+  "mode": "selftest"
+}

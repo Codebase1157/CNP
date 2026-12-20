@@ -1,0 +1,9 @@
+{
+  "png_sha256": "8786fcbe12c7616ede4ff8fec1f0c36ef4fcea96b82f2a9d891e647888f42a74",
+  "pdf_sha256": "3068c2d26a30d711547aeca2bcab1b76e8e63f96300d77cf806cad65dcf5730b",
+  "inputs": [
+    "results/tables/table_IX_uncertainty.csv"
+  ],
+  "spec_sha256": "8273469ab3be000411c6019e6a64f17f8f58ca3f9fb015e13bf8d1cd9277bf53",
+  "mode": "selftest"
+}

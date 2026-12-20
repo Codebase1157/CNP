@@ -1,0 +1,126 @@
+{
+  "docx_version": "v15_round4",
+  "image_count": 15,
+  "images": [
+    {
+      "name": "fig_01.png",
+      "sha256": "12fca56ee546623c00f5fa41e25c5cf22c1e68cb6a3b43036d7a0d18219921e6",
+      "md5": "fc17409c4b4e5eceed6ab6e9f90dc07b",
+      "size_bytes": 31,
+      "alt_text": "Figure 1 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_02.png",
+      "sha256": "6b48c47959e3eafa72b81cb677c4cd9975c08dad54cfbdcf18a8ee37cc230fc0",
+      "md5": "92e05514a0bc40b5f1ff48c0a4235cd4",
+      "size_bytes": 31,
+      "alt_text": "Figure 2 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_03.png",
+      "sha256": "815cba95a44bdf07cfd006d4c0f23902408a765f58ec7761a852ecaf467ccba9",
+      "md5": "cb8f1594f8e52a4c864af0224e9d1d02",
+      "size_bytes": 31,
+      "alt_text": "Figure 3 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_04.png",
+      "sha256": "9dc3741b8cae54ca48eaf234f7d5673ef51c4faa26e2eb28ca042679371fe7b6",
+      "md5": "15138bfde808fadc9c07b71823038b56",
+      "size_bytes": 31,
+      "alt_text": "Figure 4 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_05.png",
+      "sha256": "9013b545820a81a51ee289556d9c5e82e07eebbfc0d0ddde71593c5cec30f679",
+      "md5": "e81674ffff61b4be9d128a1ad6043c03",
+      "size_bytes": 31,
+      "alt_text": "Figure 5 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_06.png",
+      "sha256": "10e7d33431e037c693e87213ddccfca3052e95a27afc8bc9a553a66cc462a5c5",
+      "md5": "6302b5f620a0a74c31e98ebcc7b57cf1",
+      "size_bytes": 31,
+      "alt_text": "Figure 6 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_07.png",
+      "sha256": "df53f24c3ac171dbf20b719be1d29e0821e3287a4a38735d346461dd2a869310",
+      "md5": "160ff183e5959a81d88793b0b5e7b6ba",
+      "size_bytes": 31,
+      "alt_text": "Figure 7 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_08.png",
+      "sha256": "8bb2cbbf4f01908a25e49642e125b8871ca99b4a16e1c40b9a1ac103d6c16fd3",
+      "md5": "f72a27b8fd3addb04f36bf44e8f0dd91",
+      "size_bytes": 31,
+      "alt_text": "Figure 8 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_09.png",
+      "sha256": "b672756c5897126c34dd95025caf728ea9a633a2c50ffb324599cfb58dbc186d",
+      "md5": "ab67a8addbca16e70f3cc7623570182c",
+      "size_bytes": 31,
+      "alt_text": "Figure 9 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_10.png",
+      "sha256": "b0e7ad3160c7450ccf1a8c388699b4397b2ccff2a4972650f6f9505efd35c46f",
+      "md5": "3add57566dc0686a1ac71022a02c1130",
+      "size_bytes": 31,
+      "alt_text": "Figure 10 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_11.png",
+      "sha256": "86c6f089def6128008739a62db26f7491056c7a9df8ab81d9144600e0573ad0c",
+      "md5": "e2ec72f4fa1694c831f8c00394dc4968",
+      "size_bytes": 31,
+      "alt_text": "Figure 11 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_12.png",
+      "sha256": "8b503114524f52c37f726224561439b16ad26b95c17b8eaff596a26173f70c13",
+      "md5": "da5bcc2ea6f56eb47b94fe549cbb9e30",
+      "size_bytes": 31,
+      "alt_text": "Figure 12 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_13.png",
+      "sha256": "a7f7520eac011cc2239e397f9c88c868ab26b6fec7e6bb65b43a7b8d135f4a90",
+      "md5": "91ba1c97c54b7fb5a4c001e9cb844e49",
+      "size_bytes": 31,
+      "alt_text": "Figure 13 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_14.png",
+      "sha256": "eed27b23848f4e77fa7bbf212548bbcb9eecc6d674a51536f3a0dbd364912536",
+      "md5": "3623a03c254dd38a73c9cbfa6c47862f",
+      "size_bytes": 31,
+      "alt_text": "Figure 14 of the manuscript",
+      "status": "embedded"
+    },
+    {
+      "name": "fig_15.png",
+      "sha256": "ee542c9f3538963c2bf3a6e1fe8fee3a253e4fa3ab9aab711104d50457c5861c",
+      "md5": "55de23d20ad3366c6088bc6ad1d8345a",
+      "size_bytes": 31,
+      "alt_text": "Figure 15 of the manuscript",
+      "status": "embedded"
+    }
+  ]
+}

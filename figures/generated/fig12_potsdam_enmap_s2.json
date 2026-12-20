@@ -1,0 +1,9 @@
+{
+  "png_sha256": "c3df391ac4846502bde0b1fafa8c5d15081c5fecc9e4ed20bab0df593566e74a",
+  "pdf_sha256": "a075e03c2bb7cfeca98f4ab4ce6ce2a3793bd2b42b67a9cb2f9bf40e6b0ff10b",
+  "inputs": [
+    "synthetic"
+  ],
+  "spec_sha256": "8273469ab3be000411c6019e6a64f17f8f58ca3f9fb015e13bf8d1cd9277bf53",
+  "mode": "selftest"
+}
