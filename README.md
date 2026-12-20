@@ -76,18 +76,6 @@ Each script prints its SHA-256 and git commit SHA to `results/logs/` on exit.
 
 Open `notebooks/01_qualitative_analysis_colab.ipynb`, set `MODE = "paper"` in cell 0, and run all. In `MODE = "selftest"` the notebook renders the same plots from the stand-ins without touching the data folders.
 
-## Citation
-
-```bibtex
-@article{cnp_fusion_2026,
-  title   = {CNP-Fusion: Calibrated Null-space Projection with Flow Matching for Hyperspectral--Multispectral Image Fusion},
-  author  = {Anonymous},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
-  year    = {2026}
-}
-```
-
-See `CITATION.cff`; the Zenodo DOI will be added on the v1.0 tag.
 
 ## Licence
 
